@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>兴趣圈 - 你的兴趣交流社区</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+      min-height: 100vh;
+      color: #333;
+    }
+
+    .container { max-width: 960px; margin: 0 auto; padding: 40px 20px; }
+
+    /* 头部 */
+    .header {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+    .header .logo {
+      font-size: 48px;
+      margin-bottom: 10px;
+    }
+    .header h1 {
+      font-size: 36px;
+      font-weight: 800;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 8px;
+    }
+    .header .slogan {
+      color: #666;
+      font-size: 16px;
+    }
+
+    /* 板块卡片 */
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 24px;
+      margin-bottom: 40px;
+    }
+    .card {
+      background: #fff;
+      border-radius: 16px;
+      padding: 32px 28px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+      transition: transform 0.2s, box-shadow 0.2s;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+      cursor: pointer;
+      border: 2px solid transparent;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.10);
+    }
+    .card.sport  { border-color: #e8f0fe; }
+    .card.sport:hover  { border-color: #4285f4; }
+    .card.repair { border-color: #fce8e6; }
+    .card.repair:hover { border-color: #ea4335; }
+    .card.pet   { border-color: #e6f4ea; }
+    .card.pet:hover   { border-color: #34a853; }
+
+    .card .icon {
+      font-size: 48px;
+      margin-bottom: 16px;
+      display: block;
+    }
+    .card h3 {
+      font-size: 22px;
+      margin-bottom: 8px;
+    }
+    .card .desc {
+      color: #888;
+      font-size: 14px;
+      line-height: 1.6;
+      margin-bottom: 18px;
+    }
+    .card .btn {
+      display: inline-block;
+      padding: 10px 24px;
+      border-radius: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      transition: background 0.2s;
+    }
+    .card.sport .btn  { background: #4285f4; color: #fff; }
+    .card.sport:hover .btn  { background: #3367d6; }
+    .card.repair .btn { background: #ea4335; color: #fff; }
+    .card.repair:hover .btn { background: #d33426; }
+    .card.pet .btn   { background: #34a853; color: #fff; }
+    .card.pet:hover .btn   { background: #2d9249; }
+
+    /* 说明区域 */
+    .info {
+      background: #fff;
+      border-radius: 16px;
+      padding: 28px 32px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+      text-align: center;
+    }
+    .info h4 {
+      font-size: 16px;
+      margin-bottom: 12px;
+      color: #555;
+    }
+    .info p {
+      font-size: 13px;
+      color: #999;
+      line-height: 1.8;
+    }
+    .info a {
+      color: #667eea;
+      text-decoration: none;
+    }
+    .info a:hover {
+      text-decoration: underline;
+    }
+
+    /* 页脚 */
+    .footer {
+      text-align: center;
+      margin-top: 40px;
+      color: #aaa;
+      font-size: 12px;
+    }
+
+    /* 响应式 */
+    @media (max-width: 640px) {
+      .header h1 { font-size: 28px; }
+      .categories { grid-template-columns: 1fr; }
+      .card { padding: 24px 20px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <!-- 头部 -->
+    <header class="header">
+      <div class="logo">💬</div>
+      <h1>兴趣圈</h1>
+      <p class="slogan">找到同好，分享热爱</p>
+    </header>
+
+    <!-- 板块卡片 -->
+    <div class="categories">
+
+      <!-- 运动天地 -->
+      <a class="card sport"
+         href="https://github.com/haiyuanyu/forum_hobby/discussions/categories/sport"
+         target="_blank" rel="noopener">
+        <span class="icon">🏃</span>
+        <h3>运动天地</h3>
+        <p class="desc">
+          跑步、健身、球类、骑行、游泳……<br>
+          聊聊你的运动日常，找一起流汗的伙伴。
+        </p>
+        <span class="btn">进入板块 →</span>
+      </a>
+
+      <!-- 修理工坊 -->
+      <a class="card repair"
+         href="https://github.com/haiyuanyu/forum_hobby/discussions/categories/repair"
+         target="_blank" rel="noopener">
+        <span class="icon">🔧</span>
+        <h3>修理工坊</h3>
+        <p class="desc">
+          家电维修、DIY 改造、工具心得……<br>
+          动手党聚集地，坏了的东西自己修。
+        </p>
+        <span class="btn">进入板块 →</span>
+      </a>
+
+      <!-- 宠物乐园 -->
+      <a class="card pet"
+         href="https://github.com/haiyuanyu/forum_hobby/discussions/categories/pet"
+         target="_blank" rel="noopener">
+        <span class="icon">🐾</span>
+        <h3>宠物乐园</h3>
+        <p class="desc">
+          养猫、养狗、养鱼、养龟……<br>
+          晒晒毛孩子，交流喂养经验。
+        </p>
+        <span class="btn">进入板块 →</span>
+      </a>
+
+    </div>
+
+    <!-- 使用说明 -->
+    <div class="info">
+      <h4>📋 使用说明</h4>
+      <p>
+        本社区基于 GitHub Discussions 搭建，完全免费。<br>
+        发帖和评论需要 GitHub 账号（<a href="https://github.com/signup" target="_blank" rel="noopener">免费注册</a>）。<br>
+        每个板块对应一个讨论分类，点击即可进入发帖交流。
+      </p>
+    </div>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+      兴趣圈 · 零成本搭建 · Powered by GitHub Discussions
+    </footer>
+
+  </div>
+</body>
+</html>
